@@ -1,5 +1,7 @@
 # Hi, I'm Marco 👋
 
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Marco%20Muratori-0A66C2?logo=linkedin&logoColor=white)](https://www.linkedin.com/in/marco-muratori-61bb09386)
+
 I'm a **Corporate Finance student at Luiss Guido Carli** in Rome, about to start the MSc after a
 BSc in Economics and Management (110/110 cum laude). I'm aiming for a career in **M&A and
 investment banking**.
@@ -39,3 +41,5 @@ the Castelli Romani. You'll also find me at the gym most days of the week.
 ---
 
 🇮🇹 Italian (native) · 🇬🇧 English (C2, IELTS 8.0) · 🇪🇸 Spanish (B2)
+
+📫 Let's connect on [**LinkedIn**](https://www.linkedin.com/in/marco-muratori-61bb09386)
