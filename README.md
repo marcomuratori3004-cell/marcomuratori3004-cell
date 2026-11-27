@@ -33,11 +33,6 @@ where I keep those models, written in Python and exported to Excel the way a dea
 `Python` · `Excel (advanced)` · `PowerPoint` · `Financial modeling` · `Valuation` · `Scenario analysis`
 · Bloomberg Market Concepts & Finance Fundamentals
 
-## Outside finance
-
-I've played piano and drums for over 15 years and still perform with a band at live venues around
-the Castelli Romani. You'll also find me at the gym most days of the week.
-
 ---
 
 **Languages:** Italian (native) · English (C2, IELTS 8.0) · Spanish (B2)
